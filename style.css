@@ -1,0 +1,18 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #a98f8f;
+}
+
+input {
+  padding: 5px;
+  border-radius: 10px;
+}
+
+button {
+  padding: 5px 10px;
+}
+
+li {
+  cursor: pointer;
+}
